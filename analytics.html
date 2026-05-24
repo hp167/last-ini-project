@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics — DRIP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="../index.html">DRIP<span class="dot">.</span></a></div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="wardrobe.html">Wardrobe</a></li>
+      <li><a href="outfits.html">Outfits</a></li>
+      <li><a href="analytics.html" class="active">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <h1>Style <em>Analytics</em></h1>
+    <p>Insights into your wardrobe habits and outfit patterns.</p>
+  </div>
+
+  <div class="analytics-section">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value">8</div>
+        <div class="stat-label">Total Items</div>
+        <div class="stat-change">↑ 2 this month</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">6</div>
+        <div class="stat-label">Saved Outfits</div>
+        <div class="stat-change">↑ 1 this week</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">126</div>
+        <div class="stat-label">Total Wears</div>
+        <div class="stat-change">↑ 18 this month</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">$4.20</div>
+        <div class="stat-label">Avg Cost/Wear</div>
+        <div class="stat-change">↓ improving</div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <h3>Wears by Category</h3>
+      <div class="bar-chart">
+        <div class="bar-group">
+          <div class="bar accent" data-height="140" style="height:4px"></div>
+          <div class="bar-label">Tops</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar" data-height="110" style="height:4px"></div>
+          <div class="bar-label">Bottoms</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar" data-height="80" style="height:4px"></div>
+          <div class="bar-label">Shoes</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar accent" data-height="60" style="height:4px"></div>
+          <div class="bar-label">Outer</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar" data-height="40" style="height:4px"></div>
+          <div class="bar-label">Access.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <h3>Most Worn Items</h3>
+      <table style="width:100%; border-collapse:collapse;">
+        <thead>
+          <tr style="border-bottom:1px solid #eee;">
+            <th style="text-align:left; padding:10px 0; font-size:13px; color:var(--ink-muted); font-weight:400;">Item</th>
+            <th style="text-align:left; padding:10px 0; font-size:13px; color:var(--ink-muted); font-weight:400;">Category</th>
+            <th style="text-align:right; padding:10px 0; font-size:13px; color:var(--ink-muted); font-weight:400;">Wears</th>
+          </tr>
+        </thead>
+        <tbody id="top-items">
+          <tr><td style="padding:12px 0; font-size:14px;">👟 White Sneakers</td><td style="font-size:13px;color:var(--ink-muted)">Shoes</td><td style="text-align:right;font-weight:500">35</td></tr>
+          <tr><td style="padding:12px 0; font-size:14px;">👖 Black Trousers</td><td style="font-size:13px;color:var(--ink-muted)">Bottoms</td><td style="text-align:right;font-weight:500">22</td></tr>
+          <tr><td style="padding:12px 0; font-size:14px;">👖 Slim Chinos</td><td style="font-size:13px;color:var(--ink-muted)">Bottoms</td><td style="text-align:right;font-weight:500">20</td></tr>
+          <tr><td style="padding:12px 0; font-size:14px;">👕 White Linen Shirt</td><td style="font-size:13px;color:var(--ink-muted)">Tops</td><td style="text-align:right;font-weight:500">12</td></tr>
+          <tr><td style="padding:12px 0; font-size:14px;">🧥 Navy Blazer</td><td style="font-size:13px;color:var(--ink-muted)">Outerwear</td><td style="text-align:right;font-weight:500">8</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-logo">DRIP<span class="dot">.</span></div>
+    <p class="copyright">&copy; 2025 DRIP Fashion App</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
